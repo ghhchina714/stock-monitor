@@ -28,7 +28,7 @@ from email.message import EmailMessage
 
 PRODUCT_URL = (
     "https://www.vancleefarpels.com/us/en/collections/jewelry/alhambra/"
-    "vcara41300---vintage-alhambra-bracelet-5-motifs.html"
+    "vcard35600---vintage-alhambra-bracelet-5-motifs.html"
 )
 
 # 按钮文字 (正则, 不区分大小写)。要改文字就改这里。
